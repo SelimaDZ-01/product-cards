@@ -70,6 +70,7 @@ body {
   width: 340px;
   display: inline-block;
   box-sizing: border-box;
+  transition: background-color 0.3s;
 
 
 }
@@ -107,18 +108,42 @@ body {
 }
 
 
-.change-card-color-button {
-  padding: 10px 20px;
+.change-card-color-button,
+.change-all-cards-button,
+.open-google-button,
+.show-log-alert-button,
+.toggle-button-color {
+  padding: 12px 20px;
   background-color: #4CAF50;
   color: white;
   border: none;
   border-radius: 8px;
-  font-size: 16px;
+  font-size: 15px;
   cursor: pointer;
-  margin: 15px;
   transition: 0.3s;
 }
 
-.change-card-color-button:hover {
+.change-card-color-button:hover,
+.change-all-cards-button:hover,
+.open-google-button:hover,
+.show-log-alert-button:hover,
+.toggle-button-color:hover {
   background-color: #388E3C;
+}
+
+
+
+
+
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.toggle-button-color.is-active {
+  background-color: #E8F4F8;
+  color: #333333;
 }
